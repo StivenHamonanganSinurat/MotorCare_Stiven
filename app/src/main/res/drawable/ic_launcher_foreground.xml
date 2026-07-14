@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Motor body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,52 C72,52 68,44 60,42 L52,42 L48,36 L36,36 L32,42 L28,44 C22,46 18,52 18,58 C18,58 22,58 24,58 C24,54 27,51 31,51 C35,51 38,54 38,58 L62,58 C62,54 65,51 69,51 C73,51 76,54 76,58 C78,58 82,58 82,58 C82,52 78,48 72,52 Z" />
+
+    <!-- Front wheel -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M69,58 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M69,58 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+
+    <!-- Rear wheel -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,58 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M31,58 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+
+    <!-- Exhaust -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,52 L28,52 L26,56 L36,56 Z" />
+
+    <!-- Seat / Rider area -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M52,42 L60,42 L62,46 L50,46 Z" />
+
+    <!-- Handlebar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M64,44 L70,40" />
+
+    <!-- Speedometer dot -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M50,48 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+
+</vector>

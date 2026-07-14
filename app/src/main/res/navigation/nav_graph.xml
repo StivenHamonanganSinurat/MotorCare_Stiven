@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_motors">
+
+    <fragment
+        android:id="@+id/navigation_motors"
+        android:name="com.motorcare.app.ui.motor.MotorListFragment"
+        android:label="Garasi"
+        tools:layout="@layout/fragment_motor_list" />
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.motorcare.app.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.motorcare.app.ui.settings.SettingsFragment"
+        android:label="Setelan"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/navigation_services"
+        android:name="com.motorcare.app.ui.service.ServiceHistoryFragment"
+        android:label="Riwayat Servis"
+        tools:layout="@layout/fragment_service_history" />
+
+    <fragment
+        android:id="@+id/navigation_fuel"
+        android:name="com.motorcare.app.ui.fuel.FuelMonitorFragment"
+        android:label="Monitor BBM"
+        tools:layout="@layout/fragment_fuel_monitor" />
+
+    <fragment
+        android:id="@+id/navigation_schedule"
+        android:name="com.motorcare.app.ui.schedule.ServiceScheduleFragment"
+        android:label="Jadwal Servis"
+        tools:layout="@layout/fragment_service_schedule" />
+
+    <fragment
+        android:id="@+id/navigation_motor_data"
+        android:name="com.motorcare.app.ui.motordata.MotorDataFragment"
+        android:label="Pajak &amp; Asuransi"
+        tools:layout="@layout/fragment_motor_data" />
+
+</navigation>

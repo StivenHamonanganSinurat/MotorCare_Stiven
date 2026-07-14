@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/ivMotorPhoto"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_motor_placeholder"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvMotorName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Honda Vario"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/btnEdit"
+            app:layout_constraintStart_toEndOf="@id/ivMotorPhoto"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvMotorBrand"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Honda Vario 150"
+            android:textColor="@color/gray_text"
+            app:layout_constraintEnd_toStartOf="@id/btnEdit"
+            app:layout_constraintStart_toStartOf="@id/tvMotorName"
+            app:layout_constraintTop_toBottomOf="@id/tvMotorName" />
+
+        <TextView
+            android:id="@+id/tvPlateNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="#E2E8F0"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp"
+            android:text="B 1234 ABC"
+            android:textSize="12sp"
+            android:textColor="#1E293B"
+            app:layout_constraintStart_toStartOf="@id/tvMotorName"
+            app:layout_constraintTop_toBottomOf="@id/tvMotorBrand" />
+
+        <TextView
+            android:id="@+id/tvYear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="2020"
+            android:textColor="@color/gray_text"
+            app:layout_constraintBottom_toBottomOf="@id/tvPlateNumber"
+            app:layout_constraintStart_toEndOf="@id/tvPlateNumber"
+            app:layout_constraintTop_toTopOf="@id/tvPlateNumber" />
+
+        <TextView
+            android:id="@+id/tvOdometer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="15,000 km"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/ivMotorPhoto"
+            app:layout_constraintTop_toBottomOf="@id/ivMotorPhoto" />
+
+        <TextView
+            android:id="@+id/tvFuelType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Pertamax"
+            android:textColor="@color/primary"
+            app:layout_constraintBottom_toBottomOf="@id/tvOdometer"
+            app:layout_constraintStart_toEndOf="@id/tvOdometer"
+            app:layout_constraintTop_toTopOf="@id/tvOdometer" />
+
+        <ImageButton
+            android:id="@+id/btnEdit"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_edit"
+            app:layout_constraintEnd_toStartOf="@id/btnDelete"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btnDelete"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_delete"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Motor Care Stiven</string>
+    
+    <!-- Navigation & Core -->
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_motor_list">Daftar Motor</string>
+    <string name="title_service_history">Riwayat Servis</string>
+    <string name="title_add_service">Tambah Servis</string>
+    <string name="title_fuel_monitor">Monitor BBM</string>
+    <string name="title_add_fuel">Catat BBM</string>
+    <string name="title_schedule">Jadwal Servis</string>
+    <string name="title_add_schedule">Tambah Jadwal</string>
+    <string name="title_settings">Pengaturan</string>
+    <string name="title_motor_data">Data Motor</string>
+    <string name="title_add_motor">Tambah Motor</string>
+    <string name="title_edit_motor">Edit Motor</string>
+    
+    <!-- Actions -->
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_add">Tambah</string>
+    <string name="action_select">Pilih</string>
+    <string name="action_backup">Backup Sekarang</string>
+    <string name="action_restore">Restore Data</string>
+    
+    <!-- Settings -->
+    <string name="pref_dark_theme">Tema Gelap</string>
+    <string name="pref_auto_backup">Backup Otomatis (7 Hari)</string>
+    <string name="pref_notif_service">Notifikasi Pengingat Servis</string>
+    <string name="pref_notif_tax">Notifikasi Pajak Kendaraan</string>
+    <string name="pref_tax_days">Pengingat Pajak (Hari Sebelumnya)</string>
+    
+    <!-- Form labels -->
+    <string name="label_motor_name">Nama Motor</string>
+    <string name="label_brand">Merk/Brand</string>
+    <string name="label_model">Model/Tipe</string>
+    <string name="label_year">Tahun Pembuatan</string>
+    <string name="label_plate_number">Nomor Polisi (Plat)</string>
+    <string name="label_odometer">Odometer (km)</string>
+    
+    <!-- Errors -->
+    <string name="error_required">Field ini harus diisi</string>
+    <string name="error_invalid_number">Angka tidak valid</string>
+</resources>
